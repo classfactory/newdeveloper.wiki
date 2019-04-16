@@ -1,0 +1,3 @@
+- Docker
+- Insomnia
+- Chrome
